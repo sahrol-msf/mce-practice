@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>MCE Full Online Exam</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.question { margin-bottom: 15px; }
+.timer { font-size: 18px; color: red; margin-bottom: 20px; }
+.progress { font-size: 16px; margin-bottom: 10px; }
+button { margin-top: 20px; padding: 10px 15px; font-size: 16px; }
+.correct { color: green; }
+.incorrect { color: red; }
+</style>
+</head>
+<body>
+<h1>MCE Full Practice Exam</h1>
+<div class="timer" id="timer">Time Remaining: 60:00</div>
+<div class="progress" id="progress">Progress: 0/30 (0%)</div>
+<form id="examForm">
+<div id="questions">
+<div class='question'><p>1. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q0' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q0' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q0' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q0' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>2. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q1' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q1' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q1' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q1' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>3. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q2' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q2' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q2' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q2' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>4. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q3' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q3' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q3' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q3' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>5. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q4' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q4' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q4' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q4' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>6. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q5' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q5' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q5' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q5' value='3' onchange='updateProgress()'> All of the above<br></div><div class='question'><p>7. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q6' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q6' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q6' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q6' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>8. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q7' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q7' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q7' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q7' value='3' onchange='updateProgress()'> All of the above<br></div><div class='question'><p>9. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q8' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q8' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q8' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q8' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>10. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q9' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q9' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q9' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q9' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>11. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q10' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q10' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q10' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q10' value='3' onchange='updateProgress()'> All of the above<br></div><div class='question'><p>12. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q11' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q11' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q11' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q11' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>13. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q12' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q12' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q12' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q12' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>14. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q13' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q13' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q13' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q13' value='3' onchange='updateProgress()'> All of the above<br></div><div class='question'><p>15. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q14' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q14' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q14' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q14' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>16. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q15' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q15' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q15' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q15' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>17. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q16' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q16' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q16' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q16' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>18. Which is an example of real-world problem solving?</p><input type='checkbox' name='q17' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q17' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q17' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q17' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>19. A teacher assigns students to create a podcast discussing solutions to local environmental issues. Which 21CLD skill is most evident?</p><input type='checkbox' name='q18' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q18' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q18' value='2' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q18' value='3' onchange='updateProgress()'> ICT Use<br></div><div class='question'><p>20. Which is an example of real-world problem solving?</p><input type='checkbox' name='q19' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q19' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q19' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q19' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>21. Which is an example of real-world problem solving?</p><input type='checkbox' name='q20' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q20' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q20' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q20' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>22. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q21' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q21' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q21' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q21' value='3' onchange='updateProgress()'> All of the above<br></div><div class='question'><p>23. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q22' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q22' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q22' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q22' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>24. Which is an example of real-world problem solving?</p><input type='checkbox' name='q23' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q23' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q23' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q23' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>25. Which is an example of real-world problem solving?</p><input type='checkbox' name='q24' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q24' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q24' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q24' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>26. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q25' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q25' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q25' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q25' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>27. Which is an example of real-world problem solving?</p><input type='checkbox' name='q26' value='0' onchange='updateProgress()'> Students calculate math problems from textbook<br><input type='checkbox' name='q26' value='1' onchange='updateProgress()'> Students design a recycling program for their school<br><input type='checkbox' name='q26' value='2' onchange='updateProgress()'> Students memorize historical dates<br><input type='checkbox' name='q26' value='3' onchange='updateProgress()'> Students copy notes<br></div><div class='question'><p>28. Which principle emphasizes students creating new ideas rather than memorizing facts?</p><input type='checkbox' name='q27' value='0' onchange='updateProgress()'> Knowledge Construction<br><input type='checkbox' name='q27' value='1' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q27' value='2' onchange='updateProgress()'> Self-Regulation<br><input type='checkbox' name='q27' value='3' onchange='updateProgress()'> Real-World Problem Solving<br></div><div class='question'><p>29. Which two strategies best promote skilled communication?</p><input type='checkbox' name='q28' value='0' onchange='updateProgress()'> Use of authentic audience<br><input type='checkbox' name='q28' value='1' onchange='updateProgress()'> Structured formats for communication<br><input type='checkbox' name='q28' value='2' onchange='updateProgress()'> Memorizing vocabulary<br><input type='checkbox' name='q28' value='3' onchange='updateProgress()'> Copying teacher notes<br></div><div class='question'><p>30. Students create a video documentary on historical events and share it on a school website. Which skill is emphasized?</p><input type='checkbox' name='q29' value='0' onchange='updateProgress()'> Skilled Communication<br><input type='checkbox' name='q29' value='1' onchange='updateProgress()'> ICT Use<br><input type='checkbox' name='q29' value='2' onchange='updateProgress()'> Collaboration<br><input type='checkbox' name='q29' value='3' onchange='updateProgress()'> All of the above<br></div>
+</div>
+<button type="button" onclick="submitExam()">Submit</button>
+</form>
+<div id="result"></div>
+<script>
+let time = 60 * 60;
+let timerElement = document.getElementById('timer');
+let interval = setInterval(function() {
+    let minutes = Math.floor(time / 60);
+    let seconds = time % 60;
+    timerElement.textContent = `Time Remaining: ${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+    if (time <= 0) { clearInterval(interval); submitExam(); }
+    time--;
+}, 1000);
+
+function updateProgress() {
+    let answered = 0;
+    for (let i = 0; i < 30; i++) {
+        if (Array.from(document.getElementsByName('q'+i)).some(cb => cb.checked)) {
+            answered++;
+        }
+    }
+    let percent = Math.floor((answered / 30) * 100);
+    document.getElementById('progress').textContent = `Progress: ${answered}/30 (${percent}%)`;
+}
+
+function submitExam() {
+    clearInterval(interval);
+    let score = 0;
+    let total = 30;
+    let explanations = ['Skilled Communication: Podcast for audience.',
+'Authentic audience and structured formats.',
+'Knowledge Construction: Creating new ideas.',
+'Authentic audience and structured formats.',
+'Skilled Communication: Podcast for audience.',
+'All of the above.',
+'Knowledge Construction: Creating new ideas.',
+'All of the above.',
+'Skilled Communication: Podcast for audience.',
+'Knowledge Construction: Creating new ideas.',
+'All of the above.',
+'Authentic audience and structured formats.',
+'Skilled Communication: Podcast for audience.',
+'All of the above.',
+'Skilled Communication: Podcast for audience.',
+'Knowledge Construction: Creating new ideas.',
+'Authentic audience and structured formats.',
+'Recycling program is real-world problem solving.',
+'Skilled Communication: Podcast for audience.',
+'Recycling program is real-world problem solving.',
+'Recycling program is real-world problem solving.',
+'All of the above.',
+'Knowledge Construction: Creating new ideas.',
+'Recycling program is real-world problem solving.',
+'Recycling program is real-world problem solving.',
+'Authentic audience and structured formats.',
+'Recycling program is real-world problem solving.',
+'Knowledge Construction: Creating new ideas.',
+'Authentic audience and structured formats.',
+'All of the above.',];
+let answers = [[2],
+[0, 1],
+[0],
+[0, 1],
+[2],
+[3],
+[0],
+[3],
+[2],
+[0],
+[3],
+[0, 1],
+[2],
+[3],
+[2],
+[0],
+[0, 1],
+[1],
+[2],
+[1],
+[1],
+[3],
+[0],
+[1],
+[1],
+[0, 1],
+[1],
+[0],
+[0, 1],
+[3],];
+for (let i = 0; i < total; i++) {
+    let selected = Array.from(document.getElementsByName('q'+i)).filter(cb => cb.checked).map(cb => parseInt(cb.value));
+    if (JSON.stringify(selected.sort()) === JSON.stringify(answers[i].sort())) {
+        score++;
+    }
+}
+document.getElementById('result').innerHTML = `<h2>Your Score: ${score}/${total}</h2>`;
+for (let i = 0; i < total; i++) {
+    document.getElementById('result').innerHTML += `<p>Q${i+1}: ${explanations[i]}</p>`;
+}
+}
+</script>
+</body>
+</html>
